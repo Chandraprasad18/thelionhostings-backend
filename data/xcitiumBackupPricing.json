@@ -1,0 +1,64 @@
+{
+  "updatedAt": "2026-12-28T10:42:07.290Z",
+  "plans": [
+    {
+      "name": "Basic",
+      "price": 130,
+      "durations": [
+        {
+          "label": "2 Years",
+          "rate": 149
+        },
+        {
+          "label": "1 Year",
+          "rate": 159
+        },
+        {
+          "label": "6 Months",
+          "rate": 169
+        }
+      ]
+    },
+    {
+      "name": "Deluxe",
+      "price": 260,
+      "durations": [
+        {
+          "label": "2 Years",
+          "rate": 260
+        },
+        {
+          "label": "1 Year",
+          "rate": 270
+        },
+        {
+          "label": "6 Months",
+          "rate": 280
+        }
+      ]
+    },
+    {
+      "name": "Professional",
+      "price": 366,
+      "durations": [
+        {
+          "label": "6 Months",
+          "rate": 366
+        }
+      ]
+    },
+    {
+      "name": "Pro+",
+      "price": 690,
+      "durations": [
+        {
+          "label": "6 Months",
+          "rate": 690
+        }
+      ]
+    }
+  ],
+  "addons": {
+    "websiteSecurityYearly": 1188
+  }
+}

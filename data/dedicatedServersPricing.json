@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-28T11:13:55.808Z",
+  "plans": [
+    {
+      "name": "Mach-1",
+      "prices": {
+        "1 Year": 9358.8,
+        "6 Months": 69112.8,
+        "3 Months": 34556.4,
+        "1 Month": 11518.8
+      }
+    },
+    {
+      "name": "Mach-3",
+      "prices": {
+        "1 Year": 10999,
+        "6 Months": 12598.8,
+        "3 Months": 13078.8,
+        "1 Month": 13558.8
+      }
+    },
+    {
+      "name": "Mach-2",
+      "prices": {
+        "1 Year": 10078.8,
+        "6 Months": 12598.8,
+        "3 Months": 13078.8,
+        "1 Month": 13558.8
+      }
+    },
+    {
+      "name": "Mach-4",
+      "prices": {
+        "1 Year": 13498.8,
+        "6 Months": 15298.8,
+        "3 Months": 15778.8,
+        "1 Month": 16258.8
+      }
+    }
+  ]
+}

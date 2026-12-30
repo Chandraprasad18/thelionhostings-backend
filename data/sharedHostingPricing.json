@@ -1,0 +1,113 @@
+{
+  "regions": {
+    "US": {
+      "note": "Best suited for visitors from US & world over",
+      "plans": [
+        {
+          "name": "Standard",
+          "options": [
+            {
+              "months": 12,
+              "price": 108
+            }
+          ]
+        },
+        {
+          "name": "Business",
+          "options": [
+            {
+              "months": 3,
+              "price": 384
+            }
+          ]
+        },
+        {
+          "name": "Pro",
+          "options": [
+            {
+              "months": 12,
+              "price": 438
+            }
+          ]
+        }
+      ]
+    },
+    "IN": {
+      "note": "Best suited for visitors from India",
+      "plans": [
+        {
+          "name": "Basic Shared Hosting",
+          "options": [
+            {
+              "months": 12,
+              "price": 129
+            },
+            {
+              "months": 24,
+              "price": 119
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "options": [
+            {
+              "months": 12,
+              "price": 149
+            }
+          ]
+        },
+        {
+          "name": "Business",
+          "options": [
+            {
+              "months": 36,
+              "price": 320
+            },
+            {
+              "months": 24,
+              "price": 340
+            },
+            {
+              "months": 12,
+              "price": 360
+            },
+            {
+              "months": 6,
+              "price": 399
+            },
+            {
+              "months": 3,
+              "price": 410
+            }
+          ]
+        },
+        {
+          "name": "Pro",
+          "options": [
+            {
+              "months": 36,
+              "price": 520
+            },
+            {
+              "months": 24,
+              "price": 570
+            },
+            {
+              "months": 12,
+              "price": 620
+            },
+            {
+              "months": 6,
+              "price": 645
+            },
+            {
+              "months": 3,
+              "price": 670
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

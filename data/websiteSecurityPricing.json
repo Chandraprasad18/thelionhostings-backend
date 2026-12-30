@@ -1,0 +1,26 @@
+{
+  "updatedAt": "2026-12-28T09:47:04.169Z",
+  "plans": [
+    {
+      "name": "Basic",
+      "price": 1188,
+      "frequency": "Weekly",
+      "removal": "Once During Initial Scan"
+    },
+    {
+      "name": "Professional",
+      "price": 3000,
+      "frequency": "Daily",
+      "removal": "Up to twice a month"
+    },
+    {
+      "name": "Premium",
+      "price": 3588,
+      "frequency": "Ongoing",
+      "removal": "Unlimited"
+    }
+  ],
+  "addons": {
+    "xcitiumMonthly": 130
+  }
+}

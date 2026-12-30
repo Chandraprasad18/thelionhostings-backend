@@ -1,0 +1,254 @@
+{
+  "regions": {
+    "IN": {
+      "note": "India WordPress hosting plans",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "226.80",
+          "durations": [
+            [
+              "3 Years",
+              "249.00"
+            ],
+            [
+              "2 Years",
+              "269.00"
+            ],
+            [
+              "1 Year",
+              "269.00"
+            ],
+            [
+              "6 Months",
+              "649.00"
+            ],
+            [
+              "3 Months",
+              "649.00"
+            ],
+            [
+              "1 Month",
+              "649.00"
+            ]
+          ]
+        },
+        {
+          "name": "Performance",
+          "price": "274.80",
+          "durations": [
+            [
+              "3 Years",
+              "299.00"
+            ],
+            [
+              "2 Years",
+              "349.00"
+            ],
+            [
+              "1 Year",
+              "349.00"
+            ],
+            [
+              "6 Months",
+              "729.00"
+            ],
+            [
+              "3 Months",
+              "729.00"
+            ],
+            [
+              "1 Month",
+              "729.00"
+            ]
+          ]
+        },
+        {
+          "name": "Business",
+          "price": "322.80",
+          "durations": [
+            [
+              "3 Years",
+              "359.00"
+            ],
+            [
+              "2 Years",
+              "419.00"
+            ],
+            [
+              "1 Year",
+              "419.00"
+            ],
+            [
+              "6 Months",
+              "799.00"
+            ],
+            [
+              "3 Months",
+              "799.00"
+            ],
+            [
+              "1 Month",
+              "799.00"
+            ]
+          ]
+        },
+        {
+          "name": "Professional",
+          "price": "742.80",
+          "durations": [
+            [
+              "3 Years",
+              "799.00"
+            ],
+            [
+              "2 Years",
+              "899.00"
+            ],
+            [
+              "1 Year",
+              "899.00"
+            ],
+            [
+              "6 Months",
+              "1,899.00"
+            ],
+            [
+              "3 Months",
+              "1,899.00"
+            ],
+            [
+              "1 Month",
+              "1,899.00"
+            ]
+          ]
+        }
+      ]
+    },
+    "US": {
+      "note": "US WordPress hosting plans",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "226.80",
+          "durations": [
+            [
+              "3 Years",
+              "226.80"
+            ],
+            [
+              "2 Years",
+              "238.80"
+            ],
+            [
+              "1 Year",
+              "238.80"
+            ],
+            [
+              "6 Months",
+              "622.80"
+            ],
+            [
+              "3 Months",
+              "622.80"
+            ],
+            [
+              "1 Month",
+              "622.80"
+            ]
+          ]
+        },
+        {
+          "name": "Performance",
+          "price": "274.80",
+          "durations": [
+            [
+              "3 Years",
+              "274.80"
+            ],
+            [
+              "2 Years",
+              "322.80"
+            ],
+            [
+              "1 Year",
+              "322.80"
+            ],
+            [
+              "6 Months",
+              "706.80"
+            ],
+            [
+              "3 Months",
+              "706.80"
+            ],
+            [
+              "1 Month",
+              "706.80"
+            ]
+          ]
+        },
+        {
+          "name": "Business",
+          "price": "322.80",
+          "durations": [
+            [
+              "3 Years",
+              "322.80"
+            ],
+            [
+              "2 Years",
+              "394.80"
+            ],
+            [
+              "1 Year",
+              "394.80"
+            ],
+            [
+              "6 Months",
+              "778.80"
+            ],
+            [
+              "3 Months",
+              "778.80"
+            ],
+            [
+              "1 Month",
+              "778.80"
+            ]
+          ]
+        },
+        {
+          "name": "Professional",
+          "price": "742.80",
+          "durations": [
+            [
+              "3 Years",
+              "742.80"
+            ],
+            [
+              "2 Years",
+              "850.80"
+            ],
+            [
+              "1 Year",
+              "850.80"
+            ],
+            [
+              "6 Months",
+              "1,822.80"
+            ],
+            [
+              "3 Months",
+              "1,822.80"
+            ],
+            [
+              "1 Month",
+              "1,822.80"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

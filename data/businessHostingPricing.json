@@ -1,0 +1,62 @@
+{
+  "regions": {
+    "IN": {
+      "note": "India business hosting plans",
+      "plans": [
+        {
+          "name": "Starter",
+          "monthlyAmount": 682,
+          "price": "682.00",
+          "duration": "3 Years at ₹750.00/month"
+        },
+        {
+          "name": "Advanced",
+          "monthlyAmount": 1042.8,
+          "price": "1,042.80",
+          "duration": "3 Years at ₹1,120.00/month"
+        },
+        {
+          "name": "Pro",
+          "monthlyAmount": 1510.8,
+          "price": "1,510.80 ",
+          "duration": "3 Years at ₹1,600.00/month"
+        },
+        {
+          "name": "Ultimate",
+          "monthlyAmount": 1894.8,
+          "price": "1,894.80",
+          "duration": "3 Years at ₹2,050.00/month"
+        }
+      ]
+    },
+    "US": {
+      "note": "US business hosting plans",
+      "plans": [
+        {
+          "name": "Starter",
+          "monthlyAmount": 682.8,
+          "price": "682.80",
+          "duration": "3 Years at ₹694.80/month"
+        },
+        {
+          "name": "Advanced",
+          "monthlyAmount": 1042.8,
+          "price": "1,042.80",
+          "duration": "3 Years at ₹1,066.80/month"
+        },
+        {
+          "name": "Pro",
+          "monthlyAmount": 1510.8,
+          "price": "1,510.80",
+          "duration": "3 Years at ₹1,534.80/month"
+        },
+        {
+          "name": "Ultimate",
+          "monthlyAmount": 1894.8,
+          "price": "1,894.80",
+          "duration": "3 Years at ₹1,918.80/month"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-28T10:04:53.665Z",
+  "plans": [
+    {
+      "name": "Professional",
+      "audience": "For Bloggers",
+      "price": 46.8,
+      "renewal": 79
+    },
+    {
+      "name": "Business",
+      "audience": "For Solopreneurs",
+      "price": 70.8,
+      "renewal": 106.8
+    },
+    {
+      "name": "Enterprise",
+      "audience": "For Growing Businesses",
+      "price": 118.8,
+      "renewal": 202.8
+    }
+  ],
+  "addons": {
+    "websiteSecurityYearly": 1188,
+    "xcitiumMonthly": 130
+  }
+}

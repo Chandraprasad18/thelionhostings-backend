@@ -1,0 +1,170 @@
+{
+  "regions": {
+    "IN": {
+      "note": "India windows hosting plans",
+      "plans": [
+        {
+          "name": "Essential",
+          "price": "162.00",
+          "durations": [
+            {
+              "label": "1 Year",
+              "price": "199.00"
+            }
+          ]
+        },
+        {
+          "name": "Premium",
+          "price": "430.00",
+          "durations": [
+            {
+              "label": "5 Years",
+              "price": "459.00"
+            },
+            {
+              "label": "3 Years",
+              "price": "459.00"
+            },
+            {
+              "label": "2 Years",
+              "price": "459.00"
+            },
+            {
+              "label": "1 Year",
+              "price": "459.00"
+            },
+            {
+              "label": "6 Months",
+              "price": "499.00"
+            },
+            {
+              "label": "3 Months",
+              "price": "499.00"
+            },
+            {
+              "label": "1 Month",
+              "price": "499.00"
+            }
+          ]
+        },
+        {
+          "name": "Business",
+          "price": "538.00",
+          "durations": [
+            {
+              "label": "5 Years",
+              "price": "569.00"
+            },
+            {
+              "label": "3 Years",
+              "price": "569.00"
+            },
+            {
+              "label": "2 Years",
+              "price": "569.00"
+            },
+            {
+              "label": "1 Year",
+              "price": "569.00"
+            },
+            {
+              "label": "6 Months",
+              "price": "615.00"
+            },
+            {
+              "label": "3 Months",
+              "price": "615.00"
+            },
+            {
+              "label": "1 Month",
+              "price": "615.00"
+            }
+          ]
+        }
+      ]
+    },
+    "US": {
+      "note": "US windows hosting plans",
+      "plans": [
+        {
+          "name": "Essential",
+          "price": "162.00",
+          "durations": [
+            {
+              "label": "1 Year",
+              "price": "162.00"
+            }
+          ]
+        },
+        {
+          "name": "Premium",
+          "price": "430.80",
+          "durations": [
+            {
+              "label": "5 Years",
+              "price": "430.80"
+            },
+            {
+              "label": "3 Years",
+              "price": "430.80"
+            },
+            {
+              "label": "2 Years",
+              "price": "430.80"
+            },
+            {
+              "label": "1 Year",
+              "price": "430.80"
+            },
+            {
+              "label": "6 Months",
+              "price": "478.80"
+            },
+            {
+              "label": "3 Months",
+              "price": "478.80"
+            },
+            {
+              "label": "1 Month",
+              "price": "478.80"
+            }
+          ]
+        },
+        {
+          "name": "Business",
+          "price": "538.80",
+          "durations": [
+            {
+              "label": "5 Years",
+              "price": "538.80"
+            },
+            {
+              "label": "3 Years",
+              "price": "538.80"
+            },
+            {
+              "label": "2 Years",
+              "price": "538.80"
+            },
+            {
+              "label": "1 Year",
+              "price": "538.80"
+            },
+            {
+              "label": "6 Months",
+              "price": "586.80"
+            },
+            {
+              "label": "3 Months",
+              "price": "586.80"
+            },
+            {
+              "label": "1 Month",
+              "price": "586.80"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

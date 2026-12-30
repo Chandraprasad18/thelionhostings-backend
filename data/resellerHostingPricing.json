@@ -1,0 +1,85 @@
+{
+  "updatedAt": "2026-12-28T09:38:19.673Z",
+  "regions": {
+    "IN": {
+      "rates": {
+        "Essential": {
+          "3 Years": 799,
+          "2 Years": 899,
+          "1 Year": 1198.8,
+          "6 Months": 1498.8,
+          "3 Months": 1898.8,
+          "1 Month": 2278.8
+        },
+        "Advance": {
+          "3 Years": 949,
+          "2 Years": 999,
+          "1 Year": 1399,
+          "6 Months": 1618.8,
+          "3 Months": 2098.8,
+          "1 Month": 2398.8
+        },
+        "Pro": {
+          "3 Years": 1499,
+          "2 Years": 1699,
+          "1 Year": 2098.8,
+          "6 Months": 2398.8,
+          "3 Months": 2798.8,
+          "1 Month": 3238.8
+        },
+        "Ultimate": {
+          "3 Years": 2499,
+          "2 Years": 2799,
+          "1 Year": 3598.8,
+          "6 Months": 4298.8,
+          "3 Months": 5198.8,
+          "1 Month": 5998.8
+        }
+      },
+      "addons": {
+        "websiteSecurityYearly": 1188,
+        "xcitiumMonthly": 149
+      }
+    },
+    "US": {
+      "rates": {
+        "Essential": {
+          "3 Years": 799,
+          "2 Years": 899,
+          "1 Year": 1198.8,
+          "6 Months": 1498.8,
+          "3 Months": 1898.8,
+          "1 Month": 2278.8
+        },
+        "Advance": {
+          "3 Years": 899,
+          "2 Years": 999,
+          "1 Year": 1318.8,
+          "6 Months": 1618.8,
+          "3 Months": 2098.8,
+          "1 Month": 2398.8
+        },
+        "Pro": {
+          "3 Years": 1499,
+          "2 Years": 1699,
+          "1 Year": 2098.8,
+          "6 Months": 2398.8,
+          "3 Months": 2798.8,
+          "1 Month": 3238.8
+        },
+        "Ultimate": {
+          "3 Years": 2499,
+          "2 Years": 2799,
+          "1 Year": 3598.8,
+          "6 Months": 4298.8,
+          "3 Months": 5198.8,
+          "1 Month": 5998.8
+        }
+      },
+      "addons": {
+        "websiteSecurityYearly": 1188,
+        "xcitiumMonthly": 130
+      }
+    }
+  }
+}

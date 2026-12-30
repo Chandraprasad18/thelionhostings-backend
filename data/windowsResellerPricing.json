@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-28T09:42:02.856Z",
+  "plans": [
+    {
+      "name": "R1",
+      "price": 1899,
+      "space": "10 GB",
+      "transfer": "200 GB"
+    },
+    {
+      "name": "R2",
+      "price": 2153.7,
+      "space": "25 GB",
+      "transfer": "500 GB"
+    },
+    {
+      "name": "R3",
+      "price": 2735.62,
+      "space": "50 GB",
+      "transfer": "1000 GB"
+    },
+    {
+      "name": "R4",
+      "price": 4397.39,
+      "space": "100 GB",
+      "transfer": "2000 GB"
+    }
+  ],
+  "addons": {
+    "websiteSecurityYearly": 1188,
+    "xcitiumMonthly": 130
+  }
+}

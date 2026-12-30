@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-28T09:59:21.566Z",
+  "pricing": {
+    "startingPrice": 24,
+    "accounts": 5,
+    "storage": "5GB/account",
+    "durationMonths": 1,
+    "pricePerAccount": 50,
+    "additionalStoragePrice": 36
+  },
+  "addons": {
+    "websiteSecurityYearly": 1188,
+    "xcitiumMonthly": 130
+  }
+}

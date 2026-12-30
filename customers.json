@@ -1,0 +1,18 @@
+[
+  {
+    "customerId": "35291353",
+    "contactId": "136714916",
+    "name": "Chandra Prasad",
+    "email": "lionuser101@example.com",
+    "password": "LionPass123",
+    "updatedAt": "2026-12-21T12:06:45.522Z"
+  },
+  {
+    "customerId": "35297911",
+    "contactId": "136714916",
+    "name": "CHANDRAPRASAD DAS",
+    "email": "chandraprasaddas18@gmail.com",
+    "password": "Chandra707723",
+    "updatedAt": "2026-12-23T07:38:41.409Z"
+  }
+]

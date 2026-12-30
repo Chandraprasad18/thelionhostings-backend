@@ -1,0 +1,35 @@
+[
+  {
+    "id": "LH-MSG-1797920290351",
+    "name": "RISI KANTA DAS",
+    "email": "tukulu1111@gmail.com",
+    "phone": "07077232036",
+    "department": "Sales",
+    "message": "hy",
+    "agreement": true,
+    "ip": "::1",
+    "createdAt": "2026-12-22T06:18:10.351Z"
+  },
+  {
+    "id": "LH-MSG-1797920197906",
+    "name": "RISI KANTA DAS",
+    "email": "tukulu1111@gmail.com",
+    "phone": "07077232036",
+    "department": "Billing",
+    "message": "hy",
+    "agreement": true,
+    "ip": "::1",
+    "createdAt": "2026-12-22T06:16:37.906Z"
+  },
+  {
+    "id": "LH-MSG-1797920176158",
+    "name": "Chandra Das",
+    "email": "chandraprasaddas18@gmail.com",
+    "phone": "7077232036",
+    "department": "Sales",
+    "message": "Need help with domain registration and hosting combo.",
+    "agreement": true,
+    "ip": "::1",
+    "createdAt": "2026-12-22T06:16:16.158Z"
+  }
+]
